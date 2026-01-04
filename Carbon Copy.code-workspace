@@ -1,0 +1,78 @@
+{
+    "folders": [
+        {
+            "name": "Carbon Copy",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "cSpell.enabledFileTypes": {
+            "*": true
+        },
+        "editor.bracketPairColorization.enabled": true,
+        "editor.formatOnSave": true,
+        "editor.detectIndentation": false,
+        "editor.tabSize": 4,
+        "eslint.rules.customizations": [
+            {
+                "rule": "*",
+                "severity": "warn"
+            }
+        ],
+        "files.exclude": {
+            "node_modules": true,
+        },
+        "files.insertFinalNewline": true,
+        "files.trimFinalNewlines": true,
+        "javascript.preferences.quoteStyle": "single",
+        "js/ts.implicitProjectConfig.target": "ES2024",
+        "powershell.codeFormatting.useConstantStrings": true,
+        "powershell.codeFormatting.useCorrectCasing": true,
+        "search.exclude": {
+            "**/node_modules": true,
+            "**/*.js": true,
+            "**/*.js.map": true
+        },
+        "todo-tree.general.tags": [
+            "BUG",
+            "HACK",
+            "FIXME",
+            "TODO",
+            "XXX",
+            "[ ]",
+            "[x]",
+            "* @todo"
+        ],
+        "typescript.tsdk": "node_modules\\typescript\\lib",
+        "typescript.format.indentSwitchCase": true,
+        "typescript.format.insertSpaceAfterCommaDelimiter": true,
+        "typescript.format.enable": true,
+        "typescript.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions": true,
+        "typescript.format.insertSpaceAfterKeywordsInControlFlowStatements": true,
+        "typescript.format.insertSpaceAfterOpeningAndBeforeClosingEmptyBraces": true,
+        "typescript.format.insertSpaceAfterOpeningAndBeforeClosingJsxExpressionBraces": true,
+        "typescript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces": true,
+        "typescript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets": false,
+        "typescript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis": false,
+        "typescript.format.insertSpaceAfterOpeningAndBeforeClosingTemplateStringBraces": true,
+        "typescript.format.insertSpaceAfterSemicolonInForStatements": true,
+        "typescript.format.insertSpaceAfterTypeAssertion": true,
+        "typescript.format.insertSpaceBeforeAndAfterBinaryOperators": true,
+        "typescript.format.insertSpaceBeforeFunctionParenthesis": false,
+        "typescript.format.placeOpenBraceOnNewLineForControlBlocks": false,
+        "typescript.format.placeOpenBraceOnNewLineForFunctions": false,
+        "typescript.preferences.quoteStyle": "single",
+        "window.border": "green",
+        "yaml.format.singleQuote": true
+    },
+    "extensions": {
+        "recommendations": [
+            "streetsidesoftware.code-spell-checker",
+            "dbaeumer.vscode-eslint",
+            "Gruntfuggly.todo-tree",
+            "PKief.material-icon-theme",
+            "SocketSecurity.vscode-socket-security",
+            "MS-CST-E.vscode-devskim"
+        ]
+    }
+}

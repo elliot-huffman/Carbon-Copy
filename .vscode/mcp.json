@@ -1,0 +1,19 @@
+{
+    "inputs": [],
+    "servers": {
+        "next-devtools": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+                "next-devtools-mcp@latest"
+            ]
+        },
+        "ESLint": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+                "@eslint/mcp@latest"
+            ]
+        }
+    }
+}

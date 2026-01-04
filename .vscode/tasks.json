@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Dev Server",
+            "detail": "Starts a hot-reload capabile localhost webserver used for development and debugging.",
+            "type": "npm",
+            "script": "dev",
+            "isBackground": true,
+            "icon": {
+                "id": "server-process"
+            },
+            "problemMatcher": {
+                "owner": "custom",
+                "pattern": {
+                    "regexp": "^$"
+                },
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "▲ Next.js *",
+                    "endsPattern": "✓ Ready in *"
+                }
+            }
+        }
+    ]
+}
